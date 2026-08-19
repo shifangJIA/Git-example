@@ -12,7 +12,8 @@ int main(void)
 	printf("Enter a number:");
 	scanf("%d",&num1);
 
-	if(num1 & 1){
+	if(num1 & 1)
+	{
 		printf("%d is odd number\n",num1);
 	}else{
 		printf("%d is even number\n",num1);

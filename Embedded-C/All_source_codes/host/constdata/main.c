@@ -5,7 +5,7 @@
 #include <stdio.h>
 #include <stdint.h>
 
-uint8_t const data = 10;
+uint8_t data = 10;
 
 int main(void)
 {
